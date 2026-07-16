@@ -1,0 +1,14 @@
+{
+  "name": "travel-tour-crawlers",
+  "version": "1.0.0",
+  "description": "Crawl tour data from travel websites using Node.js and axios.",
+  "type": "module",
+  "scripts": {
+    "crawl:vietravel": "node src/crawl/sites/vietravel/cli.js",
+    "crawl:hanvina": "node src/crawl/sites/hanvina/cli.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0"
+  }
+}
